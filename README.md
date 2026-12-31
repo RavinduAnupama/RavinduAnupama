@@ -53,9 +53,22 @@
 
 ## Certifications
 
-- **NVQ Level 4: Software Developer**, [View certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/National%20Certificate.pdf)
-- **Web Designer for Beginners**, [View certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf)
-- **Front-End Web Development**, [View certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Front-End_Web_Development_E-Certificate.pdf)
+<table align="center">
+  <tr>
+    <td align="center" width="33%">
+      <b>NVQ Level 4</b><br/>Software Developer<br/><br/>
+      <a href="https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/National%20Certificate.pdf">View certificate</a>
+    </td>
+    <td align="center" width="33%">
+      <b>Web Designer for Beginners</b><br/><br/>
+      <a href="https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf">View certificate</a>
+    </td>
+    <td align="center" width="33%">
+      <b>Front-End Web Development</b><br/><br/>
+      <a href="https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Front-End_Web_Development_E-Certificate.pdf">View certificate</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
