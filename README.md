@@ -55,20 +55,18 @@
 
 <table width="100%">
   <tr>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <h3>🎓 NVQ Level 4</h3>
       <b>Software Developer</b><br/>
       <sub>Technical College</sub><br/><br/>
       <a href="https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/National%20Certificate.pdf">📄 View Certificate</a>
     </td>
-    <td width="50%" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <h3>🌐 Web Designer</h3>
-      <b>Web Designer for Beginners</b><br/><br/><br/>
+      <b>Web Designer for Beginners</b><br/><br/>
       <a href="https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf">📄 View Certificate</a>
     </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="33%" align="center" valign="top">
       <h3>💻 Front-End Development</h3>
       <b>Front-End Web Development</b><br/><br/>
       <a href="https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Front-End_Web_Development_E-Certificate.pdf">📄 View Certificate</a>
