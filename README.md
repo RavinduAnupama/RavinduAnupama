@@ -70,8 +70,19 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RavinduAnupama&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RavinduAnupama&layout=compact&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api?username=RavinduAnupama&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+  />
+
+  <img
+    height="180"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=RavinduAnupama&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Top Languages"
+  />
+</p>
   <br/>
   <img src="https://streak-stats.demolab.com/?user=RavinduAnupama&theme=tokyonight&hide_border=true" />
 </p>
