@@ -15,7 +15,7 @@
 
 ## About Me
 
-- **Software Developer** at Nanosoft Solution (Pvt) Ltd, building scalable web applications with Laravel and MySQL
+- **Senior Technical Assistant & Software Developer** at Nanosoft Solution (Pvt) Ltd, building scalable web applications with Laravel and MySQL
 - **NVQ Level 4 Software Developer**, College of Technology, Galle
 - **Core strengths:** HTML, CSS, JavaScript, PHP, Laravel, MySQL
 - **Currently learning:** React, React Native, Node.js, MongoDB, CodeIgniter
@@ -24,8 +24,15 @@
 
 ## Experience
 
+### Senior Technical Assistant & Software Developer · Nanosoft Solution (Pvt) Ltd
+*January 2027 – Present*
+
+- Develop and maintain scalable web applications using Laravel
+- Manage and optimize MySQL databases for performance and reliability
+- Collaborate with cross-functional teams to deliver projects on schedule
+
 ### Software Developer · Nanosoft Solution (Pvt) Ltd
-*July 2025 – Present*
+*July 2025 – December 2026*
 
 - Develop and maintain scalable web applications using Laravel
 - Manage and optimize MySQL databases for performance and reliability
