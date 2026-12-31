@@ -27,9 +27,13 @@
 ### Senior Technical Assistant & Software Developer · Nanosoft Solution (Pvt) Ltd
 *January 2027 – Present*
 
-- Develop and maintain scalable web applications using Laravel
-- Manage and optimize MySQL databases for performance and reliability
-- Collaborate with cross-functional teams to deliver projects on schedule
+- Develop, enhance, and maintain software applications based on business requirements.
+- Provide technical assistance, troubleshoot software issues, and ensure smooth system operations.
+- Design, manage, and maintain MySQL databases and optimize SQL queries.
+- Develop and maintain reports using Crystal Reports and database queries.
+- Perform system testing, debugging, and application maintenance.
+- Analyze technical requirements and implement effective software solutions.
+- Assist in system deployments, configurations, and ongoing technical support.
 
 ### Software Developer · Nanosoft Solution (Pvt) Ltd
 *July 2025 – December 2026*
