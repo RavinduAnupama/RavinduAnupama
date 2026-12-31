@@ -1,90 +1,72 @@
-<h1 align="center">Hi 👋, I'm Ravindu Anupama</h1>
-<h3 align="center">💻 Full-Stack Developer from Sri Lanka</h3>
+<h1 align="center">Ravindu Anupama</h1>
+<h3 align="center">Full-Stack Developer · Laravel · PHP · React</h3>
 
 <p align="center">
-  Passionate about building modern web applications and continuously learning new technologies 🚀
+  Building clean, scalable web applications from Sri Lanka. Always learning, always shipping.
+</p>
+
+<p align="center">
+  <a href="mailto:ravinduanupama30@gmail.com"><img src="https://img.shields.io/badge/Email-ravinduanupama30%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/ravindu-anupama-666b0133b" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/RavinduAnupama" target="_blank"><img src="https://img.shields.io/badge/GitHub-RavinduAnupama-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 ---
 
-## 🚀 About Me
-- 🎓 Completed **NVQ Level 4 - Software Developer** at *College of Technology - Galle*
-- 💡 Strong in **HTML, CSS, PHP, Laravel**
-- 📚 Currently learning **React, React Native, Node.js, MongoDB, CodeIgniter**
-- 🎮 Fun fact: I love gaming and exploring tech
+## About Me
+
+- **Software Developer** at Nanosoft Solution (Pvt) Ltd, building scalable web applications with Laravel and MySQL
+- **NVQ Level 4 Software Developer**, College of Technology, Galle
+- **Core strengths:** HTML, CSS, JavaScript, PHP, Laravel, MySQL
+- **Currently learning:** React, React Native, Node.js, MongoDB, CodeIgniter
 
 ---
 
-## 📜 Certifications
+## Experience
 
-- 🏆 [NVQ Level 4 Software Developer Certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/National%20Certificate.pdf)
-- 📘 [Web Designer for Beginners E-Certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf)
-- 📘 [Front End Web Development E-Certificate.pdf](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Front-End_Web_Development_E-Certificate.pdf)
+### Software Developer · Nanosoft Solution (Pvt) Ltd
+*July 2025 – Present*
 
----
+- Develop and maintain scalable web applications using Laravel
+- Manage and optimize MySQL databases for performance and reliability
+- Collaborate with cross-functional teams to deliver projects on schedule
 
-## 💼 Work Experience
+### Intern Web Developer · Nanosoft Solution (Pvt) Ltd
+*January 2025 – July 2025*
 
-### 💻 Software Developer  
-**Nanosoft Solution (PVT) Ltd**  
-📅 *July 2025 – Present*
-
-- Developed scalable web applications using **Laravel**
-- Managed and optimized **MySQL** databases
-- Collaborated with development teams to deliver projects efficiently
+- Built responsive, cross-browser interfaces with HTML, CSS, and Bootstrap
+- Developed server-side features with PHP and MySQL
+- Used Git and GitHub for version control and team workflows
 
 ---
 
-### 🌐 Intern Web Developer  
-**Nanosoft Solution (PVT) Ltd**  
-📅 *Jan 2025 – July 2025*
+## Certifications
 
-- Built responsive websites using **HTML, CSS, Bootstrap**
-- Developed web applications with **PHP & MySQL**
-- Worked with **Git & GitHub** for version control
+- **NVQ Level 4: Software Developer**, [View certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/National%20Certificate.pdf)
+- **Web Designer for Beginners**, [View certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf)
+- **Front-End Web Development**, [View certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Front-End_Web_Development_E-Certificate.pdf)
 
 ---
 
-## 🌐 Connect With Me
+## Tech Stack
 
 <p align="left">
-  <a href="https://github.com/RavinduAnupama" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/ravindu-anupama-666b0133b" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
-  </a>
-</p>
-
-📫 Email: **ravinduanupama30@gmail.com**
-
----
-
-## 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react,nodejs,php,laravel,codeigniter,python,mongodb,mysql,git,figma,photoshop" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,laravel,react,nodejs,mysql,mongodb,git,github,figma,vscode,python" />
 </p>
 
 ---
 
-## 📊 Most Used Languages
+## GitHub Stats
 
 <p align="center">
-  <img src="https://quickchart.io/chart?c={type:'pie',data:{labels:['HTML','PHP','JavaScript','CSS','TypeScript','Java'],datasets:[{data:[40,20,7.5,20,10,2.5]}]}}&w=500&h=300" />
-</p>
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=RavinduAnupama&show_icons=true&theme=tokyonight" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=RavinduAnupama&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RavinduAnupama&layout=compact&theme=tokyonight&hide_border=true" />
   <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=RavinduAnupama&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com/?user=RavinduAnupama&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
 
-## ⚡ Fun Fact
-> “Code. Learn. Build. Repeat.” 🔁
+<p align="center">
+  <i>Open to freelance projects and full-time opportunities. Let's build something great.</i>
+</p>
