@@ -18,7 +18,8 @@
 ## 📜 Certifications
 
 - 🏆 [NVQ Level 4 Software Developer Certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/National%20Certificate.pdf)
-- 📘 [Web Designer for Beginners Certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf)
+- 📘 [Web Designer for Beginners E-Certificate](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Web_Design_for_Beginners_E-Certificate.pdf)
+- 📘 [Front End Web Development E-Certificate.pdf](https://github.com/RavinduAnupama/RavinduAnupama/blob/main/E-Cetificates/Front-End_Web_Development_E-Certificate.pdf)
 
 ---
 
